@@ -20,9 +20,7 @@ npm install
 npm run dev
 ```
 
-Abra http://localhost:3001/ no seu navegador para ver o resultado.
-
-Abra http://localhost:3001/docs no seu navegador para ver a documentação das rotas.
+Abra http://localhost:3000/ no seu navegador para ver o resultado.
 
 ---
 
