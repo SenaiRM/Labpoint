@@ -4,14 +4,14 @@ Repositório do sistema de reserva de laboratorios e salas do Senai
 
 **Alunos:** Nathan Candido Miguel, Luiza Moura, Ygor de Souza, Kevila Freitas, Vitor Rodrigues
 
-**Turma:** ADS - 2º período
+**Turma:** ADS - 3º período
 
 ---
 
 # Frontend
 
 > [!WARNING]
-> Versão recomendada do [NodeJs](https://nodejs.org/en/download) é 24 LTS ou superior
+> Versão recomendada do [NodeJs](https://nodejs.org/en/download) é 26 LTS ou superior
 
 # Iniciando
 
@@ -27,24 +27,23 @@ Abra http://localhost:3000/ no seu navegador para ver o resultado.
 # Backend
 
 > [!WARNING]
-> Versão recomendada do [Java ou OpenJDK](https://adoptium.net/pt-BR/temurin/releases) é 25 LTS ou superior
+> Versão recomendada do [.NET](https://dotnet.microsoft.com/pt-br/download) é 10 LTS ou superior
 
 > [!WARNING]
-> Versão recomendada do [Maven](https://maven.apache.org/) é 3.8 ou superior
-
-> [!WARNING]
-> Versão recomendada do [Docker](https://www.docker.com/) é 4 ou superior
+> Para o banco de dados, recomendo baixar o [Docker](https://www.docker.com/) ou [Postgres](https://www.postgresql.org/)
+>
+> Caso esteja usando o postgre nativo, nao se esqueça de configurar as credencias de acesso em `./src/main/resources/application.json`
 
 # Iniciando
 
 ```bash
-mvn clean install
-mvn spring-boot:run
+dotnet restore
+dotnet run
 ```
 
-Abra http://localhost:3001/ no seu navegador para ver o resultado.
+Abra http://localhost:8080/ no seu navegador para ver o resultado.
 
-Abra http://localhost:3001/docs no seu navegador para ver a documentação das rotas.
+Abra http://localhost:8080/scalar no seu navegador para ver a documentação das rotas.
 
 ---
 
