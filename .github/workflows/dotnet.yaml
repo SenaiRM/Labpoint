@@ -1,0 +1,29 @@
+name: .NET CI/CD Pipeline
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: labpoint-backend
+    steps:
+    - name: Checkout do código
+      uses: actions/checkout@v7
+      with:
+        submodules: recursive
+
+    - name: Configurar .NET SDK
+      uses: actions/setup-dotnet@v6
+      with:
+        dotnet-version: '10.0.x'
+
+    - name: Restaurar dependências
+      run: dotnet restore
+
+    - name: Compilar o projeto
+      run: dotnet build --configuration Release --no-restore

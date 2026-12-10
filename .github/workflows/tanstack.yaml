@@ -1,0 +1,29 @@
+name: NODEJS CI/CD Pipeline
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: labpoint-frontend
+    steps:
+    - name: Checkout do código
+      uses: actions/checkout@v7
+      with:
+        submodules: recursive
+
+    - name: Configurar nodejs
+      uses: actions/setup-node@v7
+      with:
+        node-version: '26.x'
+
+    - name: Instalar dependências
+      run: npm install
+
+    - name: Compilar o projeto
+      run: npm run build

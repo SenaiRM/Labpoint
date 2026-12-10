@@ -1,0 +1,6 @@
+[submodule "labpoint-frontend"]
+	path = labpoint-frontend
+	url = https://github.com/LabPointer/labpoint-frontend.git
+[submodule "labpoint-backend"]
+	path = labpoint-backend
+	url = https://github.com/LabPointer/labpoint-backend.git

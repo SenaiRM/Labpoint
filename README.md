@@ -47,9 +47,15 @@ Abra http://localhost:8080/scalar no seu navegador para ver a documentação das
 
 ---
 
+# Atualizar projeto
+
+```bash
+git submodule update --remote
+```
+
 ## Ferramentas
 
-<img src="yuta.gif" width="300px" align="right">
+<img src="top-gun.gif" width="300px" align="right">
 
 - [Café](https://youtu.be/EoxVfN3iUFg?si=XSu6RRHCJZyEhZ5i&t=18)
 - ["~~Determinação~~"](https://www.youtube.com/watch?v=kmcTEZTrsNg)
